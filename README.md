@@ -236,7 +236,7 @@ Remember to pass the path to this file if it's not named `tsconfig.json` (even
 if it's a JS project, the default flag might still look for `tsconfig.json`
 unless you explicitly pass `--TypeScript jsconfig.json`).
 
-## Contributing 🤝
+## Contributing 🫱🏻‍🫲🏿
 
 Contributions are welcome! Please see [`CONTRIBUTING.md`](CONTRIBUTING.md) for
 guidelines and feel free to submit a Pull Request.
