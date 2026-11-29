@@ -1,3 +1,16 @@
+## 0.3.6
+
+### Added
+
+- `Echo`, `Exec` and `JSON` functions with their interfaces, plus logging for
+  each step they run.
+
+### Change
+
+- Updated dependencies:
+    - Bump `@types/node` from 26.6.7 to 26.6.11
+    - Bump `tsc-alias` from 1.9.10 to 1.9.12
+
 ## 0.3.5
 
 ### Fixed
