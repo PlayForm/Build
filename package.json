@@ -34,12 +34,12 @@
 		"prepublishOnly": "node --no-warnings --import tsx/esm Source/Class/Build.ts 'Source/**/*.ts'"
 	},
 	"dependencies": {
-		"@types/node": "26.6.5",
-		"commander": "15.0.0",
+		"@types/node": "26.6.7",
+		"commander": "15.1.0",
 		"deepmerge-ts": "8.0.2",
 		"esbuild": "0.28.2",
 		"fast-glob": "3.3.3",
-		"tsc-alias": "1.9.9",
+		"tsc-alias": "1.9.10",
 		"typescript": "7.0.2"
 	},
 	"devDependencies": {
