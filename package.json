@@ -40,7 +40,7 @@
 		"esbuild": "0.28.2",
 		"fast-glob": "3.3.3",
 		"tsc-alias": "1.9.12",
-		"typescript": "7.0.2"
+		"typescript": "7.1.2"
 	},
 	"devDependencies": {
 		"tsx": "4.23.16"
