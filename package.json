@@ -36,7 +36,7 @@
 	"dependencies": {
 		"@types/node": "26.6.12",
 		"commander": "15.1.0",
-		"deepmerge-ts": "8.0.2",
+		"deepmerge-ts": "8.0.3",
 		"esbuild": "0.28.2",
 		"fast-glob": "3.3.3",
 		"tsc-alias": "1.9.12",
